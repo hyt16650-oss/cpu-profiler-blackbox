@@ -1,0 +1,82 @@
+2026-04-27 13:58:31,309 - INFO - CPU Profiler Collector started
+2026-04-27 13:58:31,309 - INFO - Config: duration=60s, freq=99Hz, retention=24h
+2026-04-27 13:58:31,310 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_135831.data -- sleep 60
+2026-04-27 13:59:33,475 - INFO - Completed: data/raw/perf_20260427_135831.data (14316980 bytes)
+2026-04-27 13:59:34,476 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_135934.data -- sleep 60
+2026-04-27 14:00:36,645 - INFO - Completed: data/raw/perf_20260427_135934.data (17499488 bytes)
+2026-04-27 14:00:37,647 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140037.data -- sleep 60
+2026-04-27 14:01:39,807 - INFO - Completed: data/raw/perf_20260427_140037.data (13210260 bytes)
+2026-04-27 14:01:40,808 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140140.data -- sleep 60
+2026-04-27 14:02:42,957 - INFO - Completed: data/raw/perf_20260427_140140.data (12681144 bytes)
+2026-04-27 14:02:43,958 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140243.data -- sleep 60
+2026-04-27 14:03:46,130 - INFO - Completed: data/raw/perf_20260427_140243.data (13184940 bytes)
+2026-04-27 14:03:47,131 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140347.data -- sleep 60
+2026-04-27 14:04:46,898 - INFO - CPU Profiler Collector started
+2026-04-27 14:04:46,898 - INFO - Config: duration=60s, freq=99Hz, retention=24h
+2026-04-27 14:04:46,898 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140446.data -- sleep 60
+2026-04-27 14:04:50,319 - INFO - Completed: data/raw/perf_20260427_140347.data (20516356 bytes)
+2026-04-27 14:04:51,320 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140451.data -- sleep 60
+2026-04-27 14:05:50,060 - INFO - Completed: data/raw/perf_20260427_140446.data (25175168 bytes)
+2026-04-27 14:05:51,062 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140551.data -- sleep 60
+2026-04-27 14:05:54,502 - INFO - Completed: data/raw/perf_20260427_140451.data (25533544 bytes)
+2026-04-27 14:05:55,503 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140555.data -- sleep 60
+2026-04-27 14:06:54,231 - INFO - Completed: data/raw/perf_20260427_140551.data (22336296 bytes)
+2026-04-27 14:06:55,234 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140655.data -- sleep 60
+2026-04-27 14:06:58,662 - INFO - Completed: data/raw/perf_20260427_140555.data (21308116 bytes)
+2026-04-27 14:06:59,663 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140659.data -- sleep 60
+2026-04-27 14:07:58,433 - INFO - Completed: data/raw/perf_20260427_140655.data (22580164 bytes)
+2026-04-27 14:07:59,436 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140759.data -- sleep 60
+2026-04-27 14:08:02,841 - INFO - Completed: data/raw/perf_20260427_140659.data (24076844 bytes)
+2026-04-27 14:08:03,842 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_140803.data -- sleep 60
+2026-04-27 14:08:53,358 - INFO - Received signal 15, stopping collector...
+2026-04-27 14:08:53,359 - INFO - Received signal 15, stopping collector...
+2026-04-27 14:08:56,050 - ERROR - perf failed: WARNING: Kernel address maps (/proc/{kallsyms,modules}) are restricted,
+check /proc/sys/kernel/kptr_restrict and /proc/sys/kernel/perf_event_paranoid.
+
+Samples in kernel functions may not be resolved if a suitable vmlinux
+file is not found in the buildid cache or in the vmlinux path.
+
+Samples in kernel modules won't be resolved at all.
+
+If some relocation was applied (e.g. kexec) symbols may be misresolved
+even with a suitable vmlinux or kallsyms file.
+
+Couldn't record kernel reference relocation symbol
+Symbol resolution may be skewed if relocation was used (e.g. kexec).
+Check /proc/kallsyms permission or run as root.
+[ perf record: Woken up 96 times to write data ]
+[ perf record: Captured and wrote 28.368 MB data/raw/perf_20260427_140803.data (38337 samples) ]
+
+2026-04-27 14:08:56,051 - INFO - Collector stopped
+2026-04-27 14:08:56,654 - ERROR - perf failed: WARNING: Kernel address maps (/proc/{kallsyms,modules}) are restricted,
+check /proc/sys/kernel/kptr_restrict and /proc/sys/kernel/perf_event_paranoid.
+
+Samples in kernel functions may not be resolved if a suitable vmlinux
+file is not found in the buildid cache or in the vmlinux path.
+
+Samples in kernel modules won't be resolved at all.
+
+If some relocation was applied (e.g. kexec) symbols may be misresolved
+even with a suitable vmlinux or kallsyms file.
+
+Couldn't record kernel reference relocation symbol
+Symbol resolution may be skewed if relocation was used (e.g. kexec).
+Check /proc/kallsyms permission or run as root.
+[ perf record: Woken up 140 times to write data ]
+[ perf record: Captured and wrote 39.431 MB data/raw/perf_20260427_140759.data (41822 samples) ]
+
+2026-04-27 14:08:56,654 - INFO - Collector stopped
+2026-04-27 14:17:21,604 - INFO - CPU Profiler Collector started
+2026-04-27 14:17:21,604 - INFO - Config: duration=10s, freq=99Hz, retention=24h
+2026-04-27 14:17:21,605 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_141721.data -- sleep 10
+2026-04-27 14:17:34,480 - INFO - Completed: data/raw/perf_20260427_141721.data (6734488 bytes)
+2026-04-27 14:17:35,481 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_141735.data -- sleep 10
+2026-04-27 14:17:47,945 - INFO - Completed: data/raw/perf_20260427_141735.data (6630124 bytes)
+2026-04-27 14:17:48,946 - INFO - Starting perf record: perf record -a -F 99 -g --call-graph dwarf,32768 -o data/raw/perf_20260427_141748.data -- sleep 10
+2026-04-27 14:17:51,877 - INFO - Received signal 15, stopping collector...
+2026-04-27 14:17:53,418 - INFO - Received signal 15, stopping collector...
+2026-04-27 14:17:51,877 - INFO - Received signal 15, stopping collector...
+2026-04-27 14:17:53,418 - ERROR - perf failed: [ perf record: Woken up 6 times to write data ]
+[ perf record: Captured and wrote 6.794 MB data/raw/perf_20260427_141748.data (1416 samples) ]
+
+2026-04-27 14:17:53,419 - INFO - Collector stopped

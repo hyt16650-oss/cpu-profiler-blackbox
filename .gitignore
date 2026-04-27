@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Data files
+data/raw/*.data
+data/folded/*.folded
+data/svg/*.svg
+
+# Logs
+logs/*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Ignore data directories anywhere
+**/data/
+
+# nohup output
+nohup.out
+src/nohup.out
