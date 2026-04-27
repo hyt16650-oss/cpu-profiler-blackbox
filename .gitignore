@@ -17,10 +17,3 @@ logs/*.log
 .idea/
 .vscode/
 *.swp
-
-# Ignore data directories anywhere
-**/data/
-
-# nohup output
-nohup.out
-src/nohup.out
