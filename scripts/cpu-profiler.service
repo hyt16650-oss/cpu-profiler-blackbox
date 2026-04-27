@@ -1,0 +1,23 @@
+[Unit]
+Description=CPU Profiler Blackbox - Continuous CPU Profiling Service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/cpu-profiler-blackbox
+ExecStart=/opt/cpu-profiler-blackbox/venv/bin/python -m collector --duration 60 --frequency 99 --retention 24
+ExecStop=/bin/kill -SIGTERM $MAINPID
+Restart=always
+RestartSec=10
+
+# 日志配置
+StandardOutput=append:/opt/cpu-profiler-blackbox/logs/collector.log
+StandardError=append:/opt/cpu-profiler-blackbox/logs/collector.log
+
+# 资源限制
+LimitNOFILE=65535
+LimitNPROC=65535
+
+[Install]
+WantedBy=multi-user.target
